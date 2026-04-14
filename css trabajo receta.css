@@ -1,0 +1,27 @@
+h1 {background-color: darkgray;
+    text-decoration: dashed;
+    text-align: center;
+    font-size: x-large;}
+    
+    p { text-shadow: 0cap;
+    
+    font-size: medium;}
+    
+    body { background-color: burlywood;}
+    
+    ol {font-size: medium;}
+    
+    img {
+        width: 500px;
+        height: auto;
+        
+        
+    }
+
+    img:hover{
+        width: 300px;
+        height: auto;
+    }
+    a:hover {
+        color: burlywood;
+    }
